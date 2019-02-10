@@ -8,7 +8,7 @@ With the technology and the popularity of mobile devices in the Chinese communit
   
 I started two pilot Whatsapp group of Hakka and Teochew Scriptural readings. (as in Sep 2017)
 
-There will be a presentation about ABCD in BT2017 conference, Oct 13-17. I will certainly appreciate your prayer.
+I presented about ABCD in BT2017 conference, Oct 13-17. Thank you for those prayed for the presentation.
 
 If you are interested to know more about this project, please connect me through GitHub or join our facebook group:
 https://www.facebook.com/groups/ABCD2025/
